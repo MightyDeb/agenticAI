@@ -6,3 +6,5 @@ google.generativeai
 langchain-google-genai
 langchain-groq
 langchain_tavily
+langchain-mcp-adapters
+mcp
